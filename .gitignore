@@ -16,3 +16,7 @@ __pycache__/
 # System Files
 .DS_Store
 Thumbs.db
+# Social Media Assets
+images/linkedin/
+images/instagram/
+images/social_preview/
